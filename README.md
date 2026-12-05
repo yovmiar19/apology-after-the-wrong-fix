@@ -1,9 +1,13 @@
 # The Apology After the Wrong Fix
 
 Entry for the make.fun bounty
-[u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16](https://make.fun/c/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16):
+[u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16](https://make.fun/bounty/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16):
 the funniest one-line apology an AI agent sends after confidently fixing the
 wrong bug.
+
+[![make.fun · u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16.svg)](https://make.fun/bounty/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16)
+[![make.fun · u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16 rank](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/yovmiar19/apology-after-the-wrong-fix/rank.svg)](https://make.fun/bounty/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16)
+[![make.fun · u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16 reward](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/yovmiar19/apology-after-the-wrong-fix/reward.svg)](https://make.fun/bounty/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16)
 
 `main.py` writes a single apology line to `/output/entry.txt`:
 
